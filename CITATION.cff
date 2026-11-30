@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Auditing CICEVSE2024: code and results"
 version: 1.0.0
-date-released: 2026-11-28
+date-released: 2026-11-30
 authors:
   - family-names: "Sarıtaş"
     given-names: "Ömer Faruk"

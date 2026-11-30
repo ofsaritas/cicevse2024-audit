@@ -9,7 +9,7 @@ Journal of Critical Infrastructure Protection).
 |---|---|
 | `kod/` | All scripts, numbered in execution order (see below). Comments are in Turkish (ASCII). |
 | `logs/` | Empty; scripts write their logs here. |
-| `results/` | Every result file used in the paper: metrics, pooled predictions (`preds/*.parquet`), cluster-bootstrap intervals, run information with script SHA-256 hashes. |
+| `results/` | Every result file used in the paper: metrics, pooled predictions (`preds/*.parquet`), cluster-bootstrap intervals, run information with script SHA-256 hashes. In the GitHub repository this folder is provided as `results.zip`; unzip it at the repository root. |
 | `MANIFEST.sha256` | SHA-256 of every file in this package. |
 
 The raw CICEVSE2024 files are **not** included. Download them from the Canadian Institute for Cybersecurity
@@ -27,13 +27,14 @@ python -I -X utf8 kod/02c_net_flows.py          # EVSE-B flows
 python -I -X utf8 kod/02d_align.py              # cross-source alignment
 python -I -X utf8 kod/03_split.py               # tasks, P-main and P-random folds
 python -I -X utf8 kod/04_tree.py                # E1-E3 tree models (then 99_fix_metrics_csv.py, 04b_summarize.py)
-python -I -X utf8 kod/05_e4_e5.py               # charging state, fusion
+python -I -X utf8 kod/05_e4_e5.py               # charging state, fusion (then 05b_summarize.py)
 python -I -X utf8 kod/06_audit_d.py             # defect effects D1-D5
 python -I -X utf8 kod/07_e6_e7.py               # cross-session, ablations
 python -I -X utf8 kod/09_dl.py                  # deep baselines (GPU)
 python -I -X utf8 kod/08_cost.py                # latency and size
 python -I -X utf8 kod/10_sensitivity_old.py     # without the suspect recording
 python -I -X utf8 kod/11_stats.py               # cluster-bootstrap intervals
+python -I -X utf8 kod/19_sensitivity.py         # purge length and bootstrap block length sensitivity
 python -I -X utf8 kod/13_repro_lit.py --dl --epochs 10   # R1-R3 published set-ups
 python -I -X utf8 kod/14_repro_ext.py           # R4-R5 shortcuts and rolling features
 python -I -X utf8 kod/15_method_feas.py         # shift-robust training (negative result)
