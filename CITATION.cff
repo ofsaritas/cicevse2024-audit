@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Auditing CICEVSE2024: code and results"
+version: 1.0.0
+date-released: 2026-11-28
+authors:
+  - family-names: "Sarıtaş"
+    given-names: "Ömer Faruk"
+    orcid: "https://orcid.org/0000-0003-2383-3059"
+    affiliation: "Department of Computer Engineering, Kayseri University"
+license: MIT

@@ -1,0 +1,12 @@
+# EVSE_HybridPT - kosularda kullanilan surumler (2026-10-28 itibariyla ayni makinede okundu; ayrintilar md/ORTAM.md)
+numpy==2.4.4
+pandas==2.3.3
+pyarrow==25.0.0
+scipy==1.17.1
+scikit-learn==1.9.0
+xgboost==3.2.0
+lightgbm==4.7.0
+catboost==1.2.10
+torch==2.5.1+cu121   # GPU: --index-url https://download.pytorch.org/whl/cu121 ; yalnizca kod/09_dl.py icin
+matplotlib==3.11.1   # yalnizca kod/17_figures.py
+transformers==5.14.1 # yalnizca kod/13_repro_lit.py --dl (DistilBERT)
