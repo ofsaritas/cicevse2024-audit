@@ -1,8 +1,7 @@
 # Auditing CICEVSE2024 — code and results (v1.0.0)
 
 Companion code for the manuscript *"Auditing CICEVSE2024: Undocumented Data Defects, Cross-Source Synchrony, and
-Leakage-Controlled Evaluation for Electric Vehicle Charger Intrusion Detection"* (Ö. F. Sarıtaş, submitted to the International
-Journal of Critical Infrastructure Protection).
+Leakage-Controlled Evaluation for Electric Vehicle Charger Intrusion Detection"* (Ö. F. Sarıtaş, submitted for publication).
 
 ## Contents
 | Folder | Content |
